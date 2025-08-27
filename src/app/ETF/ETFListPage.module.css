@@ -1,0 +1,221 @@
+/* EtfListPage.module.css */
+
+.container {
+  max-width: 1280px; /* max-w-7xl equivalent if 1 unit = 4px, 7xl is 1280px */
+  margin: 30px auto; /* mx-auto */
+  padding: 2rem 1rem; /* py-8 px-4 equivalent */
+  background-color: #1f2937; /* A darker background for the overall page */
+  color: #e0e0e0;
+  font-family: 'Inter', sans-serif;
+  border-radius: 12px; /* 추가: container에도 둥근 모서리 적용 */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4); /* 추가: container 그림자 */
+}
+
+.pageTitle {
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: 700; /* font-bold */
+  text-align: center;
+  color: #3b82f6; /* text-blue-500 */
+  margin-bottom: 2rem; /* mb-8 */
+}
+
+.searchAndFilterSection {
+  display: flex;
+  flex-direction: column; /* flex-col */
+  gap: 1rem; /* gap-4 */
+  margin-bottom: 2rem; /* mb-8 */
+}
+
+@media (min-width: 768px) { /* md breakpoint */
+  .searchAndFilterSection {
+    flex-direction: row; /* md:flex-row */
+  }
+}
+
+.searchBar {
+  flex-grow: 1; /* flex-grow */
+  padding: 0.75rem; /* p-3 */
+  border-radius: 0.5rem; /* rounded-lg */
+  background-color: #374151; /* bg-gray-700 */
+  color: #fff; /* text-white */
+  border: 1px solid #4b5563; /* border border-gray-600 */
+  transition: all 0.2s ease-in-out; /* transition-all */
+}
+
+.searchBar::placeholder {
+  color: #9ca3af; /* placeholder color */
+}
+
+.searchBar:focus {
+  border-color: #3b82f6; /* focus:border-blue-500 */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5); /* focus:ring focus:ring-blue-500 focus:ring-opacity-50 */
+  outline: none;
+}
+
+.sectorButtonsContainer {
+  display: flex;
+  flex-wrap: wrap; /* flex-wrap */
+  gap: 0.5rem; /* gap-2 */
+}
+
+.sectorButton {
+  padding: 0.5rem 1rem; /* px-4 py-2 */
+  border-radius: 0.5rem; /* rounded-lg */
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 500; /* font-medium */
+  transition: all 0.2s ease-in-out; /* transition-all */
+  background-color: #374151; /* bg-gray-700 */
+  color: #d1d5db; /* text-gray-300 */
+  cursor: pointer; /* 버튼에 커서 포인터 추가 */
+  border: none; /* 버튼 기본 테두리 제거 */
+}
+
+.sectorButton:hover {
+  background-color: #4b5563; /* hover:bg-gray-600 */
+  color: #fff; /* hover:text-white */
+}
+
+.sectorButtonSelected {
+  background-color: #2563eb; /* bg-blue-600 */
+  color: #fff; /* text-white */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+}
+
+.tableWrapper { /* overflow-x-auto */
+  background-color: #1f2937; /* bg-gray-800 */
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+}
+
+.etfTable {
+  min-width: 100%; /* min-w-full */
+  border-collapse: collapse;
+  color: #d1d5db; /* text-gray-200 */
+}
+
+.tableHeadRow {
+  background-color: #374151; /* bg-gray-700 */
+  color: #f3f4f6; /* text-gray-100 */
+  text-transform: uppercase; /* uppercase */
+  font-size: 0.875rem; /* text-sm */
+  line-height: 1.25rem; /* leading-normal */
+}
+
+.tableHeadCell {
+  padding: 0.75rem 1.5rem; /* py-3 px-6 */
+  text-align: left;
+  cursor: pointer;
+}
+
+.tableBodyRow {
+  border-bottom: 1px solid #374151; /* border-b border-gray-700 */
+  transition: background-color 0.2s ease-in-out; /* transition-colors */
+}
+
+.tableBodyRow:hover {
+  background-color: #4b5563; /* hover:bg-gray-700 */
+}
+
+.tableBodyCell {
+  padding: 0.75rem 1.5rem; /* py-3 px-6 */
+  text-align: left;
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 300; /* font-light */
+}
+
+/* Flexbox for name and ticker within the table cell */
+.tableBodyCell.flex {
+  display: flex;
+  align-items: center;
+}
+
+.etfName {
+  font-weight: 700; /* font-bold */
+  color: #60a5fa; /* text-blue-400 */
+  margin-right: 0.5rem; /* mr-2 */
+}
+
+.etfTicker {
+  color: #9ca3af; /* text-gray-400 */
+  font-size: 0.75rem; /* text-xs */
+}
+
+.dividendYield {
+  color: #34d399; /* text-green-400 */
+  font-weight: 500; /* font-medium */
+}
+
+.mostTradedSection {
+  margin-top: 3rem; /* mt-12 */
+  padding: 1.5rem; /* p-6 */
+  background-color: #1f2937; /* bg-gray-800 */
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+}
+
+.mostTradedTitle {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700; /* font-bold */
+  color: #3b82f6; /* text-blue-500 */
+  margin-bottom: 1rem; /* mb-4 */
+  text-align: center;
+}
+
+.mostTradedList {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr)); /* grid-cols-1 */
+  gap: 1rem; /* gap-4 */
+}
+
+@media (min-width: 768px) { /* md breakpoint */
+  .mostTradedList {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* md:grid-cols-2 */
+  }
+}
+
+@media (min-width: 1024px) { /* lg breakpoint */
+  .mostTradedList {
+    grid-template-columns: repeat(3, minmax(0, 1fr)); /* lg:grid-cols-3 */
+  }
+}
+
+.mostTradedItem {
+  background-color: #374151; /* bg-gray-700 */
+  padding: 1rem; /* p-4 */
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mostTradedInfo {
+  display: flex;
+  align-items: center;
+}
+
+.mostTradedName {
+  font-weight: 700; /* font-bold */
+  color: #60a5fa; /* text-blue-400 */
+  font-size: 1.125rem; /* text-lg */
+  margin-right: 0.5rem; /* mr-2 */
+}
+
+.mostTradedTicker {
+  color: #9ca3af; /* text-gray-400 */
+  font-size: 0.875rem; /* text-sm */
+}
+
+.mostTradedValues {
+  text-align: right;
+}
+
+.mostTradedVolume {
+  color: #34d399; /* text-green-400 */
+  font-weight: 600; /* font-semibold */
+}
+
+.mostTradedPrice {
+  color: #9ca3af; /* text-gray-400 */
+  font-size: 0.75rem; /* text-xs */
+}

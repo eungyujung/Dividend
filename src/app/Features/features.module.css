@@ -1,0 +1,153 @@
+/*
+  모든 요소에 box-sizing: border-box를 적용하여
+  패딩과 보더가 너비에 포함되도록 설정합니다.
+*/
+.container {
+  box-sizing: border-box;
+  background-color: #1f2937;
+  color: #e0e0e0;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  max-width: 800px;
+  margin: 40px auto;
+  font-family: 'Arial', sans-serif;
+}
+
+.title {
+  color: #3b82f6;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #d1d5db;
+}
+
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #4b5563;
+  border-radius: 8px;
+  background-color: #374151;
+  color: #fff;
+  font-size: 1em;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.calculateButton {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 1.1em;
+  font-weight: bold;
+  color: #fff;
+  background-color: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  box-sizing: border-box;
+}
+
+.calculateButton:hover {
+  background-color: #2563eb;
+  transform: translateY(-2px);
+}
+
+.results {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.results h2 {
+  color: #3b82f6;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.results table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: right;
+  background-color: #374151;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.results table th,
+.results table td {
+  padding: 12px 15px;
+  border: 1px solid #4b5563;
+}
+
+.results table th {
+  background-color: #4b5563;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+}
+
+.results table tbody tr:nth-child(even) {
+  background-color: #4b5563;
+}
+
+.results table tbody tr:hover {
+  background-color: #55606d;
+}
+
+.monthlyYields {
+  display: flex;
+  flex-direction: column;
+}
+
+.yieldGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.yieldInputContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.yieldInputContainer span {
+  font-size: 0.9em;
+  color: #d1d5db;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+/* --- 스피너 버튼 제거를 위한 CSS --- */
+/* Chrome, Safari, Edge, Opera */
+.formGroup input::-webkit-outer-spin-button,
+.formGroup input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+.formGroup input[type=number] {
+  -moz-appearance: textfield;
+}
+/* ------------------------------- */
